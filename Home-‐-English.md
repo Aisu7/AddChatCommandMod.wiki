@@ -9,7 +9,7 @@ Welcome to the AddChatCommandMod wiki!<br/>
 ![日本語のWikiはこちら！](url)<br/>
 
 <br/><br/>
-## 免責事項
+## Disclaimer
 > [!WARNING]
 > This mod is not affiliated with Among Us or Innersloth LLC, and the content contained therein is not endorsed or otherwise sponsored by Innersloth LLC. Portions of the materials contained herein are property of Innersloth LLC. © Innersloth LLC.<br>
 
