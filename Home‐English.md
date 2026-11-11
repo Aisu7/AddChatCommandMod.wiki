@@ -6,7 +6,7 @@
 > This mod is being developed now.This Wiki confining the future-developing information.
 
 Welcome to the AddChatCommandMod wiki!<br/>
-![日本語のWikiはこちら！](https://github.com/Aisu7/AddChatCommandMod/wiki)<br/>
+[日本語のWikiはこちら！](https://github.com/Aisu7/AddChatCommandMod/wiki) <br/>
 
 <br/><br/>
 ## Disclaimer
